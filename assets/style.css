@@ -1,0 +1,173 @@
+
+:root {
+    --primary-color: #0f766e;
+    --primary-hover: #115e59;
+    --primary-light: #ccfbf1;
+    --accent-color: #f59e0b;
+    --bg-light: #f8fafc;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: #1e293b;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.navbar-custom {
+    background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+    box-shadow: 0 2px 8px rgba(15, 118, 110, 0.2);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 500;
+    padding: 0.5rem 0.85rem;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.card-stat {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: #ffffff;
+}
+
+.card-stat:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.card-custom .card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #f1f5f9;
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+}
+
+.table-custom thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+.badge-saldo-aman {
+    background-color: #10b981;
+    color: white;
+}
+
+.badge-saldo-tipis {
+    background-color: #f59e0b;
+    color: #1e293b;
+}
+
+.badge-kasbon {
+    background-color: #ef4444;
+    color: white;
+}
+
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 0.875rem;
+}
+
+@media print {
+    .no-print,
+    nav,
+    .navbar,
+    .btn,
+    .btn-group,
+    footer,
+    .filter-card,
+    .modal,
+    .alert {
+        display: none !important;
+    }
+
+    body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+    }
+
+    .container, .container-fluid {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .card {
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .card-header {
+        background-color: #f8fafc !important;
+        color: #000000 !important;
+        font-weight: bold;
+    }
+
+    .table {
+        border: 1px solid #000000 !important;
+        width: 100% !important;
+    }
+
+    .table th, .table td {
+        border: 1px solid #cbd5e1 !important;
+        color: #000000 !important;
+        padding: 6px 8px !important;
+    }
+
+    .print-header {
+        display: block !important;
+        text-align: center;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #000000;
+    }
+}
+
+.print-header {
+    display: none;
+}
